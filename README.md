@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **236** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **243** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:39 | 7 | [2026-11-30_1939.md](2026-11-30_1939.md) | Anthropic to announce it has cracked encryption designed to protect against quantum compu… |
 | 19:19 | 3 | [2026-11-30_1919.md](2026-11-30_1919.md) | Apple signs news deals with the BBC, CNN and others to improve Siri AI |
 | 19:02 | 11 | [2026-11-30_1902.md](2026-11-30_1902.md) | Nvidia and partners will put 200,000 AI chips in Israel by 2030 |
 | 18:36 | 9 | [2026-11-30_1836.md](2026-11-30_1836.md) | Erin Witmer, VP of Data Science, Machine Learning, and AI at Pluralsight – Interview Seri… |
