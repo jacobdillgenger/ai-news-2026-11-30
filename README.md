@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **312** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **322** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:41 | 10 | [2026-11-30_2341.md](2026-11-30_2341.md) | Physics-guided AI helps 6G networks train models and serve users on the same airwaves |
 | 23:19 | 4 | [2026-11-30_2319.md](2026-11-30_2319.md) | China’s new export rules may block US access to robotics hardware |
 | 22:57 | 3 | [2026-11-30_2257.md](2026-11-30_2257.md) | SpaceX, подвинься. Немецкая Isar Aerospace хочет построить свою сверхтяжелую ракету Super… |
 | 22:38 | 5 | [2026-11-30_2238.md](2026-11-30_2238.md) | Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts |
