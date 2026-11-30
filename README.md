@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **233** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **236** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:19 | 3 | [2026-11-30_1919.md](2026-11-30_1919.md) | Apple signs news deals with the BBC, CNN and others to improve Siri AI |
 | 19:02 | 11 | [2026-11-30_1902.md](2026-11-30_1902.md) | Nvidia and partners will put 200,000 AI chips in Israel by 2030 |
 | 18:36 | 9 | [2026-11-30_1836.md](2026-11-30_1836.md) | Erin Witmer, VP of Data Science, Machine Learning, and AI at Pluralsight – Interview Seri… |
 | 18:19 | 8 | [2026-11-30_1819.md](2026-11-30_1819.md) | Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink |
