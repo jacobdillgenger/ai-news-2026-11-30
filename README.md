@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:05 | 4 | [2026-11-30_0705.md](2026-11-30_0705.md) | Three questions facing Nvidia's Jensen Huang as he appears before Congress |
 | 06:36 | 3 | [2026-11-30_0636.md](2026-11-30_0636.md) | «Эта история — заведомая ложь». SpaceX обвинила The Washington Post во лжи об использован… |
 | 06:18 | 3 | [2026-11-30_0618.md](2026-11-30_0618.md) | IA : comment l’essor exponentiel des data centers en Ile-de-France devient un enjeu énerg… |
 | 05:51 | 2 | [2026-11-30_0551.md](2026-11-30_0551.md) | Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback |
