@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **27** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:19 | 4 | [2026-11-30_0819.md](2026-11-30_0819.md) | UN-Bericht: Menschenhandel: Immer häufiger Mädchen als Opfer entdeckt |
 | 07:55 | 2 | [2026-11-30_0755.md](2026-11-30_0755.md) | AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape |
 | 07:25 | 2 | [2026-11-30_0725.md](2026-11-30_0725.md) | How Agentic AI is Changing the Way Data Centres Work |
 | 07:05 | 4 | [2026-11-30_0705.md](2026-11-30_0705.md) | Three questions facing Nvidia's Jensen Huang as he appears before Congress |
