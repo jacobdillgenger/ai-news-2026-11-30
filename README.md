@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **27** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:55 | 2 | [2026-11-30_0755.md](2026-11-30_0755.md) | AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape |
 | 07:25 | 2 | [2026-11-30_0725.md](2026-11-30_0725.md) | How Agentic AI is Changing the Way Data Centres Work |
 | 07:05 | 4 | [2026-11-30_0705.md](2026-11-30_0705.md) | Three questions facing Nvidia's Jensen Huang as he appears before Congress |
 | 06:36 | 3 | [2026-11-30_0636.md](2026-11-30_0636.md) | «Эта история — заведомая ложь». SpaceX обвинила The Washington Post во лжи об использован… |
