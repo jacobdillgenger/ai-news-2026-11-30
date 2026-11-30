@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **43** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:36 | 4 | [2026-11-30_0936.md](2026-11-30_0936.md) | Belfort Labs Releases Bel-0, an LLM Running Entirely on Encrypted Data |
 | 09:06 | 5 | [2026-11-30_0906.md](2026-11-30_0906.md) | Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes |
 | 08:45 | 3 | [2026-11-30_0845.md](2026-11-30_0845.md) | Ericsson Finds GenAI Traffic Small but More Uplink-Intensive |
 | 08:19 | 4 | [2026-11-30_0819.md](2026-11-30_0819.md) | UN-Bericht: Menschenhandel: Immer häufiger Mädchen als Opfer entdeckt |
