@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **133** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **148** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:06 | 15 | [2026-11-30_1606.md](2026-11-30_1606.md) | Apple strikes deals with news publishers to make Siri AI more useful |
 | 15:36 | 10 | [2026-11-30_1536.md](2026-11-30_1536.md) | Export Control on the Honor System: Why AI Chips Must Prove Where They Are and Who Is Usi… |
 | 15:07 | 11 | [2026-11-30_1507.md](2026-11-30_1507.md) | China Sets Export Controls on Legged Robots and AI Software |
 | 14:49 | 5 | [2026-11-30_1449.md](2026-11-30_1449.md) | Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google |
