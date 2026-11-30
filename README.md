@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **5** digests · **7** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **6** digests · **9** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:45 | 2 | [2026-11-30_0445.md](2026-11-30_0445.md) | Künstliche Intelligenz: Digitalminister hält Altersprüfung auch bei KI für denkbar |
 | 03:35 | 1 | [2026-11-30_0335.md](2026-11-30_0335.md) | Sicherheitsvorfall bei OpenAI: Warum ein KI-Agent plötzlich Mails weiterleiten wollte |
 | 02:40 | 1 | [2026-11-30_0240.md](2026-11-30_0240.md) | Circles Sets Global Growth Plan Around AI-Native Telecom Platform |
 | 01:03 | 2 | [2026-11-30_0103.md](2026-11-30_0103.md) | AI’s next great opportunity is in the physical world |
