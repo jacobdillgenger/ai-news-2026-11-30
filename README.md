@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **285** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **294** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:56 | 9 | [2026-11-30_2156.md](2026-11-30_2156.md) | Nvidia заберёт A16, Apple подождёт A14 — TSMC раскрыла планы на ближайшие три года |
 | 21:28 | 8 | [2026-11-30_2128.md](2026-11-30_2128.md) | ИИ Claude взломал одну из самых сложных систем шифрования в мире — защиту от квантовых ко… |
 | 21:12 | 5 | [2026-11-30_2112.md](2026-11-30_2112.md) | Webinar \| KI-Agenten: Aufgaben automatisieren und die Kontrolle behalten |
 | 20:51 | 11 | [2026-11-30_2051.md](2026-11-30_2051.md) | SpaceXSI vereint Cursor und bisherige KI-Coding-Tools unter der neuen Marke Grok Build |
