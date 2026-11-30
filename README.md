@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **48** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:28 | 4 | [2026-11-30_1028.md](2026-11-30_1028.md) | Google Deepmind: Bei Gemini hilft die KI jetzt selbst nach |
 | 09:59 | 5 | [2026-11-30_0959.md](2026-11-30_0959.md) | Nordkorea: ChatGPT-ähnlicher KI-Assistent warnt vor unerlaubten Fragen |
 | 09:36 | 4 | [2026-11-30_0936.md](2026-11-30_0936.md) | Belfort Labs Releases Bel-0, an LLM Running Entirely on Encrypted Data |
 | 09:06 | 5 | [2026-11-30_0906.md](2026-11-30_0906.md) | Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes |
