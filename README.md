@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **261** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **272** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:51 | 11 | [2026-11-30_2051.md](2026-11-30_2051.md) | SpaceXSI vereint Cursor und bisherige KI-Coding-Tools unter der neuen Marke Grok Build |
 | 20:28 | 15 | [2026-11-30_2028.md](2026-11-30_2028.md) | OpenAI will lieber keine Superintelligenz als eine, die der Menschheit die Kontrolle nimmt |
 | 20:03 | 3 | [2026-11-30_2003.md](2026-11-30_2003.md) | Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin |
 | 19:39 | 7 | [2026-11-30_1939.md](2026-11-30_1939.md) | Anthropic to announce it has cracked encryption designed to protect against quantum compu… |
