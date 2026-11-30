@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **58** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **62** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:28 | 4 | [2026-11-30_1128.md](2026-11-30_1128.md) | GenAI im Mobilfunk: Der Datenverkehr wächst – und der Upload wird wichtiger |
 | 11:09 | 4 | [2026-11-30_1109.md](2026-11-30_1109.md) | Amazon will eigene KI-Chips direkt an andere Unternehmen verkaufen |
 | 10:54 | 2 | [2026-11-30_1054.md](2026-11-30_1054.md) | Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entlässt, darf sich nicht verstecken |
 | 10:28 | 4 | [2026-11-30_1028.md](2026-11-30_1028.md) | Google Deepmind: Bei Gemini hilft die KI jetzt selbst nach |
