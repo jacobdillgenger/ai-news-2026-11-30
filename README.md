@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **74** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **79** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:27 | 5 | [2026-11-30_1227.md](2026-11-30_1227.md) | Edge AI in wonderland |
 | 12:08 | 6 | [2026-11-30_1208.md](2026-11-30_1208.md) | "Das Rennen um die Sprachmodelle haben wir verpasst": Dieses Startup sieht Industrial AI… |
 | 11:50 | 6 | [2026-11-30_1150.md](2026-11-30_1150.md) | Genomics Plans AWS Quick Integration for Mystra Genetic Analytics |
 | 11:28 | 4 | [2026-11-30_1128.md](2026-11-30_1128.md) | GenAI im Mobilfunk: Der Datenverkehr wächst – und der Upload wird wichtiger |
