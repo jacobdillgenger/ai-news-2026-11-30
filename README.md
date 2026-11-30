@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **31** digests · **107** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **32** digests · **112** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:49 | 5 | [2026-11-30_1449.md](2026-11-30_1449.md) | Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google |
 | 14:29 | 3 | [2026-11-30_1429.md](2026-11-30_1429.md) | About 15% of ChatGPT chats seek life advice, The New York Times reports |
 | 14:12 | 5 | [2026-11-30_1412.md](2026-11-30_1412.md) | Doppelhaushalt 2027/2028: Rot-Grün plant mehr Geld für Schulwege und Seniorenarbeit |
 | 13:55 | 1 | [2026-11-30_1355.md](2026-11-30_1355.md) | Всё ради национальной безопасности: Китай ограничивает поставки гуманоидных роботов |
