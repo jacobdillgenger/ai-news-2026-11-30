@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **173** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **184** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:15 | 11 | [2026-11-30_1715.md](2026-11-30_1715.md) | DWP cyber attack likely carried out using AI, says Burnham |
 | 16:59 | 15 | [2026-11-30_1659.md](2026-11-30_1659.md) | MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein |
 | 16:29 | 10 | [2026-11-30_1629.md](2026-11-30_1629.md) | IBM Releases Granite Embedding Vision R2 for Page-Image Retrieval |
 | 16:06 | 15 | [2026-11-30_1606.md](2026-11-30_1606.md) | Apple strikes deals with news publishers to make Siri AI more useful |
