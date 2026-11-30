@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **7** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **8** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:51 | 2 | [2026-11-30_0551.md](2026-11-30_0551.md) | Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback |
 | 05:26 | 2 | [2026-11-30_0526.md](2026-11-30_0526.md) | Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Rev… |
 | 04:45 | 2 | [2026-11-30_0445.md](2026-11-30_0445.md) | Künstliche Intelligenz: Digitalminister hält Altersprüfung auch bei KI für denkbar |
 | 03:35 | 1 | [2026-11-30_0335.md](2026-11-30_0335.md) | Sicherheitsvorfall bei OpenAI: Warum ein KI-Agent plötzlich Mails weiterleiten wollte |
