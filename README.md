@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **205** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **213** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:19 | 8 | [2026-11-30_1819.md](2026-11-30_1819.md) | Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink |
 | 18:00 | 9 | [2026-11-30_1800.md](2026-11-30_1800.md) | Ubuntu baut lokalen KI-Launcher |
 | 17:39 | 12 | [2026-11-30_1739.md](2026-11-30_1739.md) | Neue Sicherheits- und Compliance-Regeln: Nvidia will wissen, wo seine KI-Chips landen und… |
 | 17:15 | 11 | [2026-11-30_1715.md](2026-11-30_1715.md) | DWP cyber attack likely carried out using AI, says Burnham |
