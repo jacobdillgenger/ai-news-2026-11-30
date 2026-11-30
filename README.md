@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **196** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **205** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:00 | 9 | [2026-11-30_1800.md](2026-11-30_1800.md) | Ubuntu baut lokalen KI-Launcher |
 | 17:39 | 12 | [2026-11-30_1739.md](2026-11-30_1739.md) | Neue Sicherheits- und Compliance-Regeln: Nvidia will wissen, wo seine KI-Chips landen und… |
 | 17:15 | 11 | [2026-11-30_1715.md](2026-11-30_1715.md) | DWP cyber attack likely carried out using AI, says Burnham |
 | 16:59 | 15 | [2026-11-30_1659.md](2026-11-30_1659.md) | MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein |
