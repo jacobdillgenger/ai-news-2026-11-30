@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **308** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **312** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:19 | 4 | [2026-11-30_2319.md](2026-11-30_2319.md) | China’s new export rules may block US access to robotics hardware |
 | 22:57 | 3 | [2026-11-30_2257.md](2026-11-30_2257.md) | SpaceX, подвинься. Немецкая Isar Aerospace хочет построить свою сверхтяжелую ракету Super… |
 | 22:38 | 5 | [2026-11-30_2238.md](2026-11-30_2238.md) | Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts |
 | 22:15 | 6 | [2026-11-30_2215.md](2026-11-30_2215.md) | Хуангу сегодня придётся объясняться перед Конгрессом США — вот шесть основных вопросов |
