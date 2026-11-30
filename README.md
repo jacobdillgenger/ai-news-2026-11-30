@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **86** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **93** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:16 | 7 | [2026-11-30_1316.md](2026-11-30_1316.md) | ​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale |
 | 12:53 | 7 | [2026-11-30_1253.md](2026-11-30_1253.md) | ETH Zürich: Roboterhund wandert nahezu autonom durch Schweizer Alpen |
 | 12:27 | 5 | [2026-11-30_1227.md](2026-11-30_1227.md) | Edge AI in wonderland |
 | 12:08 | 6 | [2026-11-30_1208.md](2026-11-30_1208.md) | "Das Rennen um die Sprachmodelle haben wir verpasst": Dieses Startup sieht Industrial AI… |
