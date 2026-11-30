@@ -1,10 +1,11 @@
 # AI News · 30 Nov 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **74** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:08 | 6 | [2026-11-30_1208.md](2026-11-30_1208.md) | "Das Rennen um die Sprachmodelle haben wir verpasst": Dieses Startup sieht Industrial AI… |
 | 11:50 | 6 | [2026-11-30_1150.md](2026-11-30_1150.md) | Genomics Plans AWS Quick Integration for Mystra Genetic Analytics |
 | 11:28 | 4 | [2026-11-30_1128.md](2026-11-30_1128.md) | GenAI im Mobilfunk: Der Datenverkehr wächst – und der Upload wird wichtiger |
 | 11:09 | 4 | [2026-11-30_1109.md](2026-11-30_1109.md) | Amazon will eigene KI-Chips direkt an andere Unternehmen verkaufen |
